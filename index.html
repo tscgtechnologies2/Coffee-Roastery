@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Roastery Brand | Elevated Daily Rituals & Carefully Roasted Coffee</title>
+  <meta name="description" content="Coffee Roastery Brand delivers small-batch artisanal coffee, precision profiling, and elevated daily rituals. Explore our curated roasts, subscriptions, and brewing guides.">
+  <!-- Google Fonts: Cormorant Garamond for luxury serif headlines & Plus Jakarta Sans for sharp modern body typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-announcement">
+    <div class="announcement-content">
+      <span>Elevated Daily Rituals</span>
+      <span class="dot">•</span>
+      <span>Small-Batch Roasting Dispatched Daily</span>
+      <span class="dot">•</span>
+      <span>Complimentary Nationwide Shipping On Orders Over $50</span>
+    </div>
+  </div>
+
+  <!-- Header & Sticky Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand-logo">
+        <span class="logo-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 4C11.58 4 8 7.58 8 12C8 18.5 16 28 16 28C16 28 24 18.5 24 12C24 7.58 20.42 4 16 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M16 16C18.2091 16 20 14.2091 20 12C20 9.79086 18.2091 8 16 8C13.7909 8 12 9.79086 12 12C12 14.2091 13.7909 16 16 16Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">Coffee Roastery Brand</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#about" class="nav-item">About</a>
+        <a href="#collections" class="nav-item">Collections</a>
+        <a href="#services" class="nav-item">Services</a>
+        <a href="#why-choose" class="nav-item">Why Us</a>
+        <a href="#process" class="nav-item">Process</a>
+        <a href="#subscriptions" class="nav-item">Subscriptions</a>
+        <a href="#journal" class="nav-item">Journal</a>
+        <a href="#contact" class="nav-item">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn-guide" id="open-roast-guide" aria-label="Open Interactive Roast Guide">
+          <span>Roast Guide</span>
+        </button>
+        <a href="#collections" class="btn btn-primary nav-cta">Shop Coffee</a>
+        <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle Mobile Menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu-overlay" id="mobile-menu-overlay"></div>
+
+  <!-- 1. Hero Section -->
+  <section class="hero-section">
+    <div class="hero-bg-accent"></div>
+    <div class="container hero-container">
+      <div class="hero-content reveal-up">
+        <div class="hero-badge">
+          <span class="badge-pulse"></span>
+          <span>Artisanal Small-Batch Roastery</span>
+        </div>
+        <h1 class="hero-headline">Carefully Roasted Coffee for Elevated Daily Rituals.</h1>
+        <p class="hero-subheadline">
+          Discover uncompromising precision across specialty beans, sensory brewing, and curated café experiences. From flexible tailored subscriptions to guided flavor discovery, every single batch is masterfully profiled for your cup.
+        </p>
+        <div class="hero-actions">
+          <a href="#collections" class="btn btn-primary btn-lg">
+            <span>Shop Coffee</span>
+            <svg class="btn-arrow" width="18" height="18" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4.16669 10H15.8334M15.8334 10L10 4.16669M15.8334 10L10 15.8334" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#about" class="btn btn-outline btn-lg">Explore Roasts</a>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <span class="metric-value">85+</span>
+            <span class="metric-label">Q-Grade Micro-Lots</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-value">100%</span>
+            <span class="metric-label">Ethically Sourced</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-value">Daily</span>
+            <span class="metric-label">Small-Batch Roasting</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal-fade">
+        <div class="hero-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=1200&q=85" alt="Carefully roasted espresso pour with golden crema and rich coffee aroma" class="hero-main-img" loading="eager">
+          
+          <div class="floating-glass-card card-top-right">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="var(--terracotta)"/>
+              </svg>
+            </div>
+            <div class="card-text">
+              <span class="card-title">Roaster's Profile</span>
+              <span class="card-desc">Dark Cacao • Caramel • Fig</span>
+            </div>
+          </div>
+
+          <div class="floating-glass-card card-bottom-left">
+            <div class="roast-progress">
+              <div class="progress-bar" style="width: 78%;"></div>
+            </div>
+            <div class="card-text">
+              <span class="card-title">Roast Curve Optimization</span>
+              <span class="card-desc">204°C First Crack • High Density</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. About Section -->
+  <section class="about-section section-padding" id="about">
+    <div class="container about-grid">
+      <div class="about-visual reveal-up">
+        <div class="image-stack">
+          <div class="stack-img-wrapper primary-img">
+            <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=800&q=80" alt="Artisanal coffee roasting equipment and freshly roasted whole coffee beans" loading="lazy">
+          </div>
+          <div class="stack-img-wrapper secondary-img">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80" alt="Precision pour over coffee brewing in ceramic dripper" loading="lazy">
+          </div>
+          <div class="badge-stamp">
+            <svg viewBox="0 0 100 100" class="rotating-text">
+              <path id="circlePath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="none"/>
+              <text><textPath href="#circlePath">COFFEE ROASTERY BRAND • SMALL BATCH • </textPath></text>
+            </svg>
+            <div class="stamp-center">
+              <span>CRB</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-content reveal-up">
+        <span class="section-tag">Our Craftsmanship</span>
+        <h2 class="section-headline">Where Sensory Precision Meets Small-Batch Roasting.</h2>
+        <p class="about-lead">
+          At Coffee Roastery Brand, our philosophy is anchored in deep respect for the seed, the soil, and the craft. We travel to equatorial high-altitude estates to source exceptional green coffee lots directly from dedicated farmers.
+        </p>
+        <p class="about-body">
+          Every batch is roasted on advanced thermal drum systems where our roasting leads monitor real-time thermodynamics. By meticulously tailoring the heat development curve for each specific origin, we unlock natural sweetness, vibrant acidity, and complex aromatics without a hint of harsh bitterness. Whether developing a velvety espresso or a crystalline single origin pour-over, our goal is simple: an extraordinary, thoughtful cup every morning.
+        </p>
+
+        <div class="craft-pillars">
+          <div class="pillar-box">
+            <span class="pillar-num">01</span>
+            <div class="pillar-info">
+              <h4>Small-Batch Roasting</h4>
+              <p>Micro-roasting in controlled 15kg drums for absolute flavor consistency and uniformity.</p>
+            </div>
+          </div>
+          <div class="pillar-box">
+            <span class="pillar-num">02</span>
+            <div class="pillar-info">
+              <h4>Direct Origin Sourcing</h4>
+              <p>Transparent partnerships ensuring sustainable agricultural practices and fair wages.</p>
+            </div>
+          </div>
+          <div class="pillar-box">
+            <span class="pillar-num">03</span>
+            <div class="pillar-info">
+              <h4>Thoughtful Brewing</h4>
+              <p>Comprehensive sensory evaluation and extraction guides engineered for your home bar.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Collections Section -->
+  <section class="collections-section section-padding" id="collections">
+    <div class="container">
+      <div class="section-header text-center reveal-up">
+        <span class="section-tag">Curated Collections</span>
+        <h2 class="section-headline">Explore Our Master Roasts</h2>
+        <p class="section-subheadline">
+          From velvety espresso extractions to rare experimental micro-lots, each collection is crafted to celebrate distinct flavor architecture.
+        </p>
+
+        <!-- Filter Tabs -->
+        <div class="collection-filters">
+          <button class="filter-btn active" data-filter="all">All Roasts</button>
+          <button class="filter-btn" data-filter="Espresso">Espresso</button>
+          <button class="filter-btn" data-filter="Filter">Filter</button>
+          <button class="filter-btn" data-filter="Cold brew">Cold Brew</button>
+          <button class="filter-btn" data-filter="Single origin">Single Origin</button>
+          <button class="filter-btn" data-filter="Signature blends">Blends</button>
+          <button class="filter-btn" data-filter="Seasonal roast">Seasonal</button>
+        </div>
+      </div>
+
+      <div class="collections-grid" id="collections-grid">
+        <!-- Card 1: Espresso -->
+        <div class="collection-card reveal-up" data-category="Espresso">
+          <div class="card-img-container">
+            <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=700&q=80" alt="Espresso collection coffee shot with thick golden crema" loading="lazy">
+            <span class="card-roast-badge">Medium-Dark Roast</span>
+          </div>
+          <div class="card-body">
+            <div class="tasting-pills">
+              <span>Dark Cacao</span>
+              <span>Brown Sugar</span>
+              <span>Toasted Pecan</span>
+            </div>
+            <h3 class="card-title">Espresso</h3>
+            <p class="card-description">
+              Rich, velvety extraction tailored for espresso machines and stovetop moka pots. Heavy body with caramelized sweetness and an enduring, silky finish.
+            </p>
+            <div class="card-footer">
+              <div class="price-wrapper">
+                <span class="price-label">Starting from</span>
+                <span class="price-val">$18.00</span>
+              </div>
+              <button class="btn btn-sm btn-outline btn-add" data-item="Espresso Collection ($18.00)">Add to Bag</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Filter -->
+        <div class="collection-card reveal-up" data-category="Filter">
+          <div class="card-img-container">
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=700&q=80" alt="Filter coffee collection manual pour over preparation" loading="lazy">
+            <span class="card-roast-badge">Light-Medium Roast</span>
+          </div>
+          <div class="card-body">
+            <div class="tasting-pills">
+              <span>Stone Fruit</span>
+              <span>Jasmine Tea</span>
+              <span>Honey Sweetness</span>
+            </div>
+            <h3 class="card-title">Filter</h3>
+            <p class="card-description">
+              Bright, delicate profiles designed for pour-over, Chemex, and batch brewers. Crisp, crystalline acidity layered over floral complexity.
+            </p>
+            <div class="card-footer">
+              <div class="price-wrapper">
+                <span class="price-label">Starting from</span>
+                <span class="price-val">$19.00</span>
+              </div>
+              <button class="btn btn-sm btn-outline btn-add" data-item="Filter Collection ($19.00)">Add to Bag</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Cold brew -->
+        <div class="collection-card reveal-up" data-category="Cold brew">
+          <div class="card-img-container">
+            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=700&q=80" alt="Cold brew coffee served over ice in crisp glass" loading="lazy">
+            <span class="card-roast-badge">Medium Roast</span>
+          </div>
+          <div class="card-body">
+            <div class="tasting-pills">
+              <span>Dark Chocolate</span>
+              <span>Vanilla Bean</span>
+              <span>Molasses</span>
+            </div>
+            <h3 class="card-title">Cold brew</h3>
+            <p class="card-description">
+              Bold, low-acidity profile engineered for 16-hour cold steeping. Exceptionally smooth, syrupy body that refreshes and revitalizes every drop.
+            </p>
+            <div class="card-footer">
+              <div class="price-wrapper">
+                <span class="price-label">Starting from</span>
+                <span class="price-val">$17.00</span>
+              </div>
+              <button class="btn btn-sm btn-outline btn-add" data-item="Cold Brew Collection ($17.00)">Add to Bag</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: Single origin -->
+        <div class="collection-card reveal-up" data-category="Single origin">
+          <div class="card-img-container">
+            <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=700&q=80" alt="Single origin roasted coffee beans from volcanic soil estates" loading="lazy">
+            <span class="card-roast-badge">Light Roast</span>
+          </div>
+          <div class="card-body">
+            <div class="tasting-pills">
+              <span>Blood Orange</span>
+              <span>Wild Berry</span>
+              <span>Bergamot</span>
+            </div>
+            <h3 class="card-title">Single origin</h3>
+            <p class="card-description">
+              Traceable micro-lot selections highlighting the pure terroir and soil chemistry of high-altitude volcanic farms. Distinct, exotic, and vibrant.
+            </p>
+            <div class="card-footer">
+              <div class="price-wrapper">
+                <span class="price-label">Starting from</span>
+                <span class="price-val">$24.00</span>
+              </div>
+              <button class="btn btn-sm btn-outline btn-add" data-item="Single Origin Collection ($24.00)">Add to Bag</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5: Signature blends -->
+        <div class="collection-card reveal-up" data-category="Signature blends">
+          <div class="card-img-container">
+            <img src="https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=700&q=80" alt="Signature blends coffee cup alongside roasted beans" loading="lazy">
+            <span class="card-roast-badge">Medium Roast</span>
+          </div>
+          <div class="card-body">
+            <div class="tasting-pills">
+              <span>Milk Chocolate</span>
+              <span>Roasted Almond</span>
+              <span>Caramel</span>
+            </div>
+            <h3 class="card-title">Signature blends</h3>
+            <p class="card-description">
+              Harmonious multi-origin creations balancing sweetness, full body, and inviting aroma. The quintessential, dependable comfort cup.
+            </p>
+            <div class="card-footer">
+              <div class="price-wrapper">
+                <span class="price-label">Starting from</span>
+                <span class="price-val">$18.50</span>
+              </div>
+              <button class="btn btn-sm btn-outline btn-add" data-item="Signature Blends ($18.50)">Add to Bag</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6: Seasonal roast -->
+        <div class="collection-card reveal-up" data-category="Seasonal roast">
+          <div class="card-img-container">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=700&q=80" alt="Seasonal roast coffee harvest in warm artisanal setting" loading="lazy">
+            <span class="card-roast-badge">Limited Harvest</span>
+          </div>
+          <div class="card-body">
+            <div class="tasting-pills">
+              <span>Spiced Rum</span>
+              <span>Ripe Fig</span>
+              <span>Black Cherry</span>
+            </div>
+            <h3 class="card-title">Seasonal roast</h3>
+            <p class="card-description">
+              Limited-edition harvest celebrations showcasing rare processing methods and experimental anaerobic fermentations. A sensory masterpiece.
+            </p>
+            <div class="card-footer">
+              <div class="price-wrapper">
+                <span class="price-label">Starting from</span>
+                <span class="price-val">$26.00</span>
+              </div>
+              <button class="btn btn-sm btn-outline btn-add" data-item="Seasonal Roast ($26.00)">Add to Bag</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Flavor Finder Widget -->
+      <div class="flavor-finder-widget reveal-up">
+        <div class="finder-header">
+          <h3>Interactive Roast Recommendation</h3>
+          <p>Select your preferred brewing method and flavor notes to get a personalized recommendation from Coffee Roastery Brand.</p>
+        </div>
+        <div class="finder-controls">
+          <div class="finder-group">
+            <label for="finder-brew">Brewing Method:</label>
+            <select id="finder-brew" class="finder-select">
+              <option value="espresso">Espresso / Moka Pot</option>
+              <option value="pourover">Pour-Over / Chemex</option>
+              <option value="coldbrew">Cold Brew Steep</option>
+              <option value="frenchpress">French Press / Immersion</option>
+            </select>
+          </div>
+          <div class="finder-group">
+            <label for="finder-flavor">Flavor Preference:</label>
+            <select id="finder-flavor" class="finder-select">
+              <option value="chocolate">Dark Chocolate & Nuts</option>
+              <option value="fruity">Vibrant Berry & Citrus</option>
+              <option value="sweet">Smooth Caramel & Honey</option>
+              <option value="bold">Heavy Body & Spiced</option>
+            </select>
+          </div>
+          <button class="btn btn-terracotta" id="btn-find-roast">Match My Roast</button>
+        </div>
+        <div class="finder-result" id="finder-result-box" style="display: none;">
+          <div class="result-content">
+            <span class="result-badge">Your Ideal Match</span>
+            <h4 id="result-title">Espresso Collection</h4>
+            <p id="result-desc">Rich, velvety extraction with dark cacao notes.</p>
+          </div>
+          <a href="#collections" class="btn btn-sm btn-primary">Shop This Match</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Services Section -->
+  <section class="services-section section-padding" id="services">
+    <div class="container">
+      <div class="section-header text-center reveal-up">
+        <span class="section-tag">Comprehensive Offerings</span>
+        <h2 class="section-headline">Tailored Coffee Services</h2>
+        <p class="section-subheadline">
+          Beyond our retail bags, we deliver curated coffee experiences tailored for home baristas, boutique cafés, and corporate spaces.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1: Subscriptions -->
+        <div class="service-card reveal-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+              <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+              <line x1="12" y1="22.08" x2="12" y2="12"></line>
+            </svg>
+          </div>
+          <h3 class="service-title">Subscriptions</h3>
+          <p class="service-desc">
+            Automated, customizable recurring coffee deliveries. Enjoy rotating micro-lots or your signature daily blend with full control to pause or adjust anytime.
+          </p>
+        </div>
+
+        <!-- Service 2: Wholesale -->
+        <div class="service-card reveal-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+          </div>
+          <h3 class="service-title">Wholesale</h3>
+          <p class="service-desc">
+            Partnering with boutique cafés, fine dining restaurants, and luxury workplaces. We provide dedicated roast schedules, competitive pricing, and technical support.
+          </p>
+        </div>
+
+        <!-- Service 3: Tasting sessions -->
+        <div class="service-card reveal-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+              <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+              <line x1="6" y1="1" x2="6" y2="4"></line>
+              <line x1="10" y1="1" x2="10" y2="4"></line>
+              <line x1="14" y1="1" x2="14" y2="4"></line>
+            </svg>
+          </div>
+          <h3 class="service-title">Tasting sessions</h3>
+          <p class="service-desc">
+            Private cupping workshops and sensory evaluations led by our roasting experts. Learn to identify origin notes, acidity profiles, and extraction metrics.
+          </p>
+        </div>
+
+        <!-- Service 4: Brewing kits -->
+        <div class="service-card reveal-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+            </svg>
+          </div>
+          <h3 class="service-title">Brewing kits</h3>
+          <p class="service-desc">
+            Curated equipment bundles featuring precision gooseneck kettles, burr grinders, artisanal drippers, and calibrated scales for the ultimate home setup.
+          </p>
+        </div>
+
+        <!-- Service 5: Gifting boxes -->
+        <div class="service-card reveal-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 12 20 22 4 22 4 12"></polyline>
+              <rect x="2" y="7" width="20" height="5"></rect>
+              <line x1="12" y1="22" x2="12" y2="7"></line>
+              <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path>
+              <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path>
+            </svg>
+          </div>
+          <h3 class="service-title">Gifting boxes</h3>
+          <p class="service-desc">
+            Luxurious multi-roast gift sets packaged in custom embossed boxes with sensory tasting guides. The perfect gesture for discerning coffee enthusiasts.
+          </p>
+        </div>
+
+        <!-- Service 6: Café supply -->
+        <div class="service-card reveal-up">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+            </svg>
+          </div>
+          <h3 class="service-title">Café supply</h3>
+          <p class="service-desc">
+            Commercial-grade barista accessories, water filtration advice, preventative machine care, and staff sensory training programs to elevate your service.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Why choose Coffee Roastery Brand Section -->
+  <section class="why-choose-section section-padding" id="why-choose">
+    <div class="why-bg-texture"></div>
+    <div class="container">
+      <div class="why-header text-center reveal-up">
+        <span class="section-tag tag-light">Our Distinction</span>
+        <h2 class="section-headline headline-light">Why Choose Coffee Roastery Brand</h2>
+        <p class="section-subheadline subheadline-light">
+          We combine artisanal tradition with modern sensory science to guarantee an unyielding standard of excellence in every bag.
+        </p>
+      </div>
+
+      <div class="value-points-grid">
+        <!-- Point 1 -->
+        <div class="value-point-card reveal-up">
+          <div class="value-icon-box">
+            <span>01</span>
+          </div>
+          <div class="value-content">
+            <h3>Small-batch roasting</h3>
+            <p>We roast exclusively in small drum capacities, giving our roasters complete control over heat conduction, caramelization, and airflow for even bean development.</p>
+          </div>
+        </div>
+
+        <!-- Point 2 -->
+        <div class="value-point-card reveal-up">
+          <div class="value-icon-box">
+            <span>02</span>
+          </div>
+          <div class="value-content">
+            <h3>Carefully sourced beans</h3>
+            <p>Direct partnerships with top-tier agricultural estates paying above market premiums to secure high-density green coffee grown under natural shade canopies.</p>
+          </div>
+        </div>
+
+        <!-- Point 3 -->
+        <div class="value-point-card reveal-up">
+          <div class="value-icon-box">
+            <span>03</span>
+          </div>
+          <div class="value-content">
+            <h3>Balanced flavor profiles</h3>
+            <p>Rigorous cupping protocols ensure each roast achieves harmonic equilibrium—highlighting natural sweetness, velvety mouthfeel, and a crisp, clean finish.</p>
+          </div>
+        </div>
+
+        <!-- Point 4 -->
+        <div class="value-point-card reveal-up">
+          <div class="value-icon-box">
+            <span>04</span>
+          </div>
+          <div class="value-content">
+            <h3>Fresh daily batches</h3>
+            <p>We never warehouse old stock. Every bag is roasted to order, rested to optimal CO₂ equilibrium, and dispatched within 24 hours with exact roast dates.</p>
+          </div>
+        </div>
+
+        <!-- Point 5 -->
+        <div class="value-point-card reveal-up">
+          <div class="value-icon-box">
+            <span>05</span>
+          </div>
+          <div class="value-content">
+            <h3>Beautiful packaging</h3>
+            <p>Our tactile, UV-protected matte pouches feature one-way degassing valves to preserve volatile aromatics while maintaining an ultra-sleek, recyclable aesthetic.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. How it works Section -->
+  <section class="process-section section-padding" id="process">
+    <div class="container">
+      <div class="section-header text-center reveal-up">
+        <span class="section-tag">Simple Precision</span>
+        <h2 class="section-headline">How It Works</h2>
+        <p class="section-subheadline">
+          Four effortless steps to transform carefully roasted whole beans into an unforgettable cup of coffee at home.
+        </p>
+      </div>
+
+      <div class="process-steps-grid">
+        <div class="process-line"></div>
+        
+        <!-- Step 1 -->
+        <div class="step-card reveal-up">
+          <div class="step-badge">01</div>
+          <div class="step-content">
+            <h3>Choose your roast</h3>
+            <p>Explore our curated collections of espresso curves, vibrant filter profiles, and seasonal single origins.</p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="step-card reveal-up">
+          <div class="step-badge">02</div>
+          <div class="step-content">
+            <h3>Select your grind</h3>
+            <p>Order whole bean for peak longevity or precision pre-ground tailored specifically to your home brewing device.</p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="step-card reveal-up">
+          <div class="step-badge">03</div>
+          <div class="step-content">
+            <h3>Brew with care</h3>
+            <p>Utilize our recommended water temperatures, grind ratios, and pour timings to unlock full sensory clarity.</p>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="step-card reveal-up">
+          <div class="step-badge">04</div>
+          <div class="step-content">
+            <h3>Enjoy the cup</h3>
+            <p>Savor the rich aroma, nuanced complexity, and elevated daily ritual crafted by Coffee Roastery Brand.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Memberships / subscription plans Section -->
+  <section class="subscriptions-section section-padding" id="subscriptions">
+    <div class="container">
+      <div class="section-header text-center reveal-up">
+        <span class="section-tag">Continuous Freshness</span>
+        <h2 class="section-headline">Memberships & Subscription Plans</h2>
+        <p class="section-subheadline">
+          Never experience a compromised morning. Select a membership plan designed around your consumption schedule and flavor preferences.
+        </p>
+      </div>
+
+      <!-- Pricing Toggle -->
+      <div class="pricing-toggle-wrapper text-center reveal-up">
+        <span class="toggle-label active" id="billing-monthly">Monthly Billing</span>
+        <label class="switch">
+          <input type="checkbox" id="pricing-toggle-checkbox">
+          <span class="slider round"></span>
+        </label>
+        <span class="toggle-label" id="billing-annual">Prepaid Annual <span class="discount-pill">Save 15%</span></span>
+      </div>
+
+      <div class="plans-grid">
+        <!-- Plan 1: Weekly coffee box -->
+        <div class="plan-card reveal-up">
+          <div class="plan-header">
+            <h3 class="plan-title">Weekly coffee box</h3>
+            <p class="plan-subtitle">Ideal for daily espresso drinkers seeking peak freshness.</p>
+            <div class="plan-price">
+              <span class="currency">$</span>
+              <span class="amount" data-monthly="16" data-annual="13">16</span>
+              <span class="period">/ week</span>
+            </div>
+          </div>
+          <ul class="plan-features">
+            <li><span>✓</span> One 250g freshly roasted bag</li>
+            <li><span>✓</span> Rotating origins weekly</li>
+            <li><span>✓</span> Roasted & shipped every Monday</li>
+            <li><span>✓</span> Free priority nationwide delivery</li>
+            <li><span>✓</span> Pause or reschedule anytime</li>
+          </ul>
+          <div class="plan-action">
+            <button class="btn btn-outline btn-full btn-subscribe" data-plan="Weekly coffee box">Subscribe Now</button>
+          </div>
+        </div>
+
+        <!-- Plan 2: Monthly bean club -->
+        <div class="plan-card featured-plan reveal-up">
+          <div class="popular-ribbon">Most Popular</div>
+          <div class="plan-header">
+            <h3 class="plan-title">Monthly bean club</h3>
+            <p class="plan-subtitle">Our curated experience for versatile home baristas.</p>
+            <div class="plan-price">
+              <span class="currency">$</span>
+              <span class="amount" data-monthly="38" data-annual="32">38</span>
+              <span class="period">/ month</span>
+            </div>
+          </div>
+          <ul class="plan-features">
+            <li><span>✓</span> Two 250g signature or seasonal bags</li>
+            <li><span>✓</span> Members-only micro-lot sample included</li>
+            <li><span>✓</span> Digital brew guides & extraction tips</li>
+            <li><span>✓</span> Free priority nationwide delivery</li>
+            <li><span>✓</span> 10% discount on all brewing accessories</li>
+          </ul>
+          <div class="plan-action">
+            <button class="btn btn-primary btn-full btn-subscribe" data-plan="Monthly bean club">Join Bean Club</button>
+          </div>
+        </div>
+
+        <!-- Plan 3: Seasonal tasting plan -->
+        <div class="plan-card reveal-up">
+          <div class="plan-header">
+            <h3 class="plan-title">Seasonal tasting plan</h3>
+            <p class="plan-subtitle">For sensory explorers discovering rare harvest lots.</p>
+            <div class="plan-price">
+              <span class="currency">$</span>
+              <span class="amount" data-monthly="54" data-annual="45">54</span>
+              <span class="period">/ quarter</span>
+            </div>
+          </div>
+          <ul class="plan-features">
+            <li><span>✓</span> Four distinct 200g rare micro-lots</li>
+            <li><span>✓</span> Comprehensive origin & terroir booklet</li>
+            <li><span>✓</span> Invite to quarterly virtual cupping session</li>
+            <li><span>✓</span> Shipped fresh every season change</li>
+            <li><span>✓</span> Exclusive first access to limited releases</li>
+          </ul>
+          <div class="plan-action">
+            <button class="btn btn-outline btn-full btn-subscribe" data-plan="Seasonal tasting plan">Select Tasting Plan</button>
+          </div>
+        </div>
+
+        <!-- Plan 4: Signature subscription -->
+        <div class="plan-card reveal-up">
+          <div class="plan-header">
+            <h3 class="plan-title">Signature subscription</h3>
+            <p class="plan-subtitle">The ultimate luxury coffee program for discerning households.</p>
+            <div class="plan-price">
+              <span class="currency">$</span>
+              <span class="amount" data-monthly="65" data-annual="55">65</span>
+              <span class="period">/ month</span>
+            </div>
+          </div>
+          <ul class="plan-features">
+            <li><span>✓</span> Three 250g bags of top-tier roasts</li>
+            <li><span>✓</span> Complimentary barista cloth & paper filters</li>
+            <li><span>✓</span> VIP direct concierge support line</li>
+            <li><span>✓</span> 20% off all brewing equipment & gifts</li>
+            <li><span>✓</span> Personalized roast profile preferences</li>
+          </ul>
+          <div class="plan-action">
+            <button class="btn btn-outline btn-full btn-subscribe" data-plan="Signature subscription">Get Signature</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Testimonials Section -->
+  <section class="testimonials-section section-padding" id="testimonials">
+    <div class="container">
+      <div class="section-header text-center reveal-up">
+        <span class="section-tag">Client Voices</span>
+        <h2 class="section-headline">Praise for Our Roasts</h2>
+        <p class="section-subheadline">
+          Read what daily coffee enthusiasts and home baristas say about the Coffee Roastery Brand experience.
+        </p>
+      </div>
+
+      <div class="testimonials-grid">
+        <!-- Testimonial 1 -->
+        <div class="testimonial-card reveal-up">
+          <div class="quote-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path d="M11.192 15.757c0-.88-.23-1.618-.69-2.217-.326-.412-.768-.683-1.327-.812-.55-.128-1.07-.137-1.54-.028-.16-.95.1-1.956.76-3.022.66-1.065 1.515-1.867 2.558-2.403L9.373 5c-.8.396-1.56.898-2.26 1.505-.71.607-1.34 1.305-1.9 2.094s-.98 1.68-1.25 2.67-0.4 2.02-.38 3.09c0 1.15.17 2.13.51 2.94s.8 1.44 1.38 1.89c.58.45 1.25.68 2.01.68 1.01 0 1.86-.34 2.55-1.02.69-.68 1.03-1.51 1.03-2.49zm10.63 0c0-.88-.23-1.618-.69-2.217-.326-.42-.77-.692-1.327-.817-.56-.124-1.074-.13-1.54-.022-.16-.94.09-1.95.75-3.02.66-1.06 1.514-1.86 2.557-2.4L19.993 5c-.8.396-1.555.898-2.26 1.505-.708.607-1.34 1.305-1.896 2.094-.56.79-.976 1.68-1.25 2.67-.275.99-.4 2.02-.377 3.09 0 1.15.17 2.13.51 2.94.34.81.8 1.44 1.38 1.89.58.45 1.25.68 2.01.68 1.01 0 1.86-.34 2.55-1.02.69-.68 1.03-1.51 1.03-2.49z"/>
+            </svg>
+          </div>
+          <p class="testimonial-text">
+            “The single origin Ethiopia changed my morning ritual forever. The clarity of the peach and jasmine notes is unlike any coffee I have brewed at home. Truly exceptional craftsmanship.”
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar initials-avatar"><span>MK</span></div>
+            <div class="author-details">
+              <span class="author-name">M. K.</span>
+              <span class="author-status">Verified Subscriber</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 2 -->
+        <div class="testimonial-card reveal-up">
+          <div class="quote-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path d="M11.192 15.757c0-.88-.23-1.618-.69-2.217-.326-.412-.768-.683-1.327-.812-.55-.128-1.07-.137-1.54-.028-.16-.95.1-1.956.76-3.022.66-1.065 1.515-1.867 2.558-2.403L9.373 5c-.8.396-1.56.898-2.26 1.505-.71.607-1.34 1.305-1.9 2.094s-.98 1.68-1.25 2.67-0.4 2.02-.38 3.09c0 1.15.17 2.13.51 2.94s.8 1.44 1.38 1.89c.58.45 1.25.68 2.01.68 1.01 0 1.86-.34 2.55-1.02.69-.68 1.03-1.51 1.03-2.49zm10.63 0c0-.88-.23-1.618-.69-2.217-.326-.42-.77-.692-1.327-.817-.56-.124-1.074-.13-1.54-.022-.16-.94.09-1.95.75-3.02.66-1.06 1.514-1.86 2.557-2.4L19.993 5c-.8.396-1.555.898-2.26 1.505-.708.607-1.34 1.305-1.896 2.094-.56.79-.976 1.68-1.25 2.67-.275.99-.4 2.02-.377 3.09 0 1.15.17 2.13.51 2.94.34.81.8 1.44 1.38 1.89.58.45 1.25.68 2.01.68 1.01 0 1.86-.34 2.55-1.02.69-.68 1.03-1.51 1.03-2.49z"/>
+            </svg>
+          </div>
+          <p class="testimonial-text">
+            “Switching our studio service to Coffee Roastery Brand was the best decision we made. Fresh daily batches, immaculate matte packaging, and a consistently velvety espresso extraction every single week.”
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar initials-avatar"><span>SR</span></div>
+            <div class="author-details">
+              <span class="author-name">S. R.</span>
+              <span class="author-status">Wholesale Client</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial 3 -->
+        <div class="testimonial-card reveal-up">
+          <div class="quote-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path d="M11.192 15.757c0-.88-.23-1.618-.69-2.217-.326-.412-.768-.683-1.327-.812-.55-.128-1.07-.137-1.54-.028-.16-.95.1-1.956.76-3.022.66-1.065 1.515-1.867 2.558-2.403L9.373 5c-.8.396-1.56.898-2.26 1.505-.71.607-1.34 1.305-1.9 2.094s-.98 1.68-1.25 2.67-0.4 2.02-.38 3.09c0 1.15.17 2.13.51 2.94s.8 1.44 1.38 1.89c.58.45 1.25.68 2.01.68 1.01 0 1.86-.34 2.55-1.02.69-.68 1.03-1.51 1.03-2.49zm10.63 0c0-.88-.23-1.618-.69-2.217-.326-.42-.77-.692-1.327-.817-.56-.124-1.074-.13-1.54-.022-.16-.94.09-1.95.75-3.02.66-1.06 1.514-1.86 2.557-2.4L19.993 5c-.8.396-1.555.898-2.26 1.505-.708.607-1.34 1.305-1.896 2.094-.56.79-.976 1.68-1.25 2.67-.275.99-.4 2.02-.377 3.09 0 1.15.17 2.13.51 2.94.34.81.8 1.44 1.38 1.89.58.45 1.25.68 2.01.68 1.01 0 1.86-.34 2.55-1.02.69-.68 1.03-1.51 1.03-2.49z"/>
+            </svg>
+          </div>
+          <p class="testimonial-text">
+            “From the seamless grind size selection to the aroma upon opening the bag, the attention to detail is remarkable. You can truly taste the small-batch roasting precision in every single cup.”
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar initials-avatar"><span>DV</span></div>
+            <div class="author-details">
+              <span class="author-name">D. V.</span>
+              <span class="author-status">Bean Club Member</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. FAQ Section -->
+  <section class="faq-section section-padding" id="faq">
+    <div class="container faq-container">
+      <div class="section-header text-center reveal-up">
+        <span class="section-tag">Got Questions?</span>
+        <h2 class="section-headline">Frequently Asked Questions</h2>
+        <p class="section-subheadline">
+          Everything you need to know about our sourcing, roasting schedules, shipping, and tailored subscription programs.
+        </p>
+      </div>
+
+      <div class="faq-accordion reveal-up">
+        <!-- FAQ 1 -->
+        <div class="faq-item active">
+          <button class="faq-question" aria-expanded="true">
+            <span>Do you offer subscriptions?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-answer" style="max-height: 200px;">
+            <p>Yes! We offer flexible, automated subscription plans including our Weekly Coffee Box, Monthly Bean Club, and Seasonal Tasting Plan. You have full control from your dashboard to pause, modify grind size, skip a delivery, or cancel at any time with zero hassle.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Can I choose my grind size?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>Absolutely. When selecting any roast from our collections or subscription plans, you can choose from Whole Bean, Espresso / Moka Pot, Pour-Over / Chemex, AeroPress, French Press, or Coarse Cold Brew grind sizes calibrated right before dispatch.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Do you ship beans?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, we ship nationwide and internationally. Every order is roasted in small batches, rested briefly to reach ideal CO₂ stability, and sealed inside UV-protected bags with one-way degassing valves. We dispatch within 24 hours of roasting.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Are the roasts single origin?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>We offer both single origin selections and master signature blends. Our 'Single Origin' and 'Seasonal Roast' collections feature unblended micro-lots from specific estates, while our 'Signature Blends' carefully combine multiple origins to achieve exceptional balance and sweetness.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Can I order coffee gifts?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, our bespoke Gifting Boxes and prepaid subscription plans make memorable presents for any coffee lover. We can ship your gift set directly to the recipient's address complete with a custom embossed note and sensory tasting guide.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 6 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Do you offer tasting events?</span>
+            <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, we regularly host private and group sensory cupping sessions, extraction workshops, and origin tastings at our main roastery space. Please check our Services section or reach out via our contact form to inquire about upcoming schedules and private bookings.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Team Section -->
+  <section class="team-section section-padding" id="team">
+    <div class="container">
+      <div class="section-header text-center reveal-up">
+        <span class="section-tag">The Artisans</span>
+        <h2 class="section-headline">Our Roastery Team</h2>
+        <p class="section-subheadline">
+          Dedicated professionals bringing decades of sensory analysis, agricultural expertise, and hospitality craftsmanship to every batch.
+        </p>
+      </div>
+
+      <div class="team-grid">
+        <!-- Role 1: Roastery Lead -->
+        <div class="team-card reveal-up">
+          <div class="team-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" alt="Roastery Lead examining green coffee bean quality in roasting room" loading="lazy">
+            <div class="team-badge">Drum Master</div>
+          </div>
+          <div class="team-info">
+            <h3 class="team-role">Roastery Lead</h3>
+            <p class="team-desc">
+              Master of thermodynamics and roast curves, overseeing daily drum roasting schedules and heat conduction parameters across all small-batch productions.
+            </p>
+          </div>
+        </div>
+
+        <!-- Role 2: Coffee Buyer -->
+        <div class="team-card reveal-up">
+          <div class="team-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80" alt="Coffee Buyer cupping coffee samples in equatorial origin farm" loading="lazy">
+            <div class="team-badge">Sourcing Lead</div>
+          </div>
+          <div class="team-info">
+            <h3 class="team-role">Coffee Buyer</h3>
+            <p class="team-desc">
+              Traveling across equatorial coffee regions to build direct, sustainable partnerships with high-altitude farmers and evaluate green bean micro-lots.
+            </p>
+          </div>
+        </div>
+
+        <!-- Role 3: Quality Controller -->
+        <div class="team-card reveal-up">
+          <div class="team-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80" alt="Quality Controller performing sensory evaluation and refractometer checks" loading="lazy">
+            <div class="team-badge">Sensory Lab</div>
+          </div>
+          <div class="team-info">
+            <h3 class="team-role">Quality Controller</h3>
+            <p class="team-desc">
+              Conducting rigorous density checks, moisture readings, and blind cupping sessions on every batch to ensure absolute flavor consistency before packing.
+            </p>
+          </div>
+        </div>
+
+        <!-- Role 4: Guest Experience Coordinator -->
+        <div class="team-card reveal-up">
+          <div class="team-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80" alt="Guest Experience Coordinator providing hospitality in coffee tasting room" loading="lazy">
+            <div class="team-badge">Hospitality</div>
+          </div>
+          <div class="team-info">
+            <h3 class="team-role">Guest Experience Coordinator</h3>
+            <p class="team-desc">
+              Curating our café hospitality, subscription concierge support, and private tasting workshops so every interaction feels inspiring and effortless.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. Journal Section -->
+  <section class="journal-section section-padding" id="journal">
+    <div class="container">
+      <div class="section-header text-center reveal-up">
+        <span class="section-tag">Editorial & Insights</span>
+        <h2 class="section-headline">The Roastery Journal</h2>
+        <p class="section-subheadline">
+          Dive deep into the science of brewing, high-altitude terroir, and the philosophies guiding our daily roasting craft.
+        </p>
+      </div>
+
+      <div class="journal-grid">
+        <!-- Article 1: Brewing methods -->
+        <article class="journal-card reveal-up">
+          <div class="journal-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=80" alt="Manual pour over brewing method showing water spiral over grounds" loading="lazy">
+            <span class="journal-category">Brewing methods</span>
+          </div>
+          <div class="journal-content">
+            <span class="journal-date">Craft Note • 5 Min Read</span>
+            <h3 class="journal-title">
+              <a href="#journal">Mastering the Pour-Over: Precision, Ratios & Temperature</a>
+            </h3>
+            <p class="journal-excerpt">
+              Discover how micro-adjustments in pour rate, water turbulence, and exact thermal stability unlock hidden floral jasmine notes and delicate sweetness in high-altitude filter coffees.
+            </p>
+            <a href="#journal" class="journal-read-more">
+              <span>Read Article</span>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="none">
+                <path d="M4.16669 10H15.8334M15.8334 10L10 4.16669M15.8334 10L10 15.8334" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Article 2: Coffee origins -->
+        <article class="journal-card reveal-up">
+          <div class="journal-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=700&q=80" alt="Coffee origins high altitude farm with ripe red cherries on branches" loading="lazy">
+            <span class="journal-category">Coffee origins</span>
+          </div>
+          <div class="journal-content">
+            <span class="journal-date">Origin Exploration • 7 Min Read</span>
+            <h3 class="journal-title">
+              <a href="#journal">Terroir & Elevation: Journey Through Volcanic Estates</a>
+            </h3>
+            <p class="journal-excerpt">
+              Explore how mineral-rich volcanic soil, indigenous shade canopies, and equatorial microclimates shape the crystalline acidity and complex aromatics of specialty green beans.
+            </p>
+            <a href="#journal" class="journal-read-more">
+              <span>Read Article</span>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="none">
+                <path d="M4.16669 10H15.8334M15.8334 10L10 4.16669M15.8334 10L10 15.8334" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Article 3: Roast inspiration -->
+        <article class="journal-card reveal-up">
+          <div class="journal-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=700&q=80" alt="Roast inspiration drum roaster showing dark roasted beans cooling" loading="lazy">
+            <span class="journal-category">Roast inspiration</span>
+          </div>
+          <div class="journal-content">
+            <span class="journal-date">Inside the Drum • 6 Min Read</span>
+            <h3 class="journal-title">
+              <a href="#journal">The Alchemy of the Drum: Decoding Light to Espresso Curves</a>
+            </h3>
+            <p class="journal-excerpt">
+              Behind the scenes of small-batch roasting: how monitoring rate of rise and precise airflow adjustments during first crack transform raw vegetal aromatics into rich cacao and caramel notes.
+            </p>
+            <a href="#journal" class="journal-read-more">
+              <span>Read Article</span>
+              <svg width="16" height="16" viewBox="0 0 20 20" fill="none">
+                <path d="M4.16669 10H15.8334M15.8334 10L10 4.16669M15.8334 10L10 15.8334" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. Contact Section -->
+  <section class="contact-section section-padding" id="contact">
+    <div class="container contact-wrapper">
+      <div class="contact-info reveal-up">
+        <span class="section-tag">Start a Conversation</span>
+        <h2 class="section-headline">Get in Touch</h2>
+        <p class="contact-lead">
+          Whether you are inquiring about wholesale programs, private cupping events, customized subscription schedules, or simply seeking brewing advice, our roastery team is at your service.
+        </p>
+
+        <div class="contact-details">
+          <div class="detail-item">
+            <div class="detail-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div class="detail-text">
+              <h4>Roastery Space & Lab</h4>
+              <p>Available by appointment for sensory cupping and wholesale evaluations.</p>
+            </div>
+          </div>
+
+          <div class="detail-item">
+            <div class="detail-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <div class="detail-text">
+              <h4>Roasting & Dispatch Hours</h4>
+              <p>Monday – Friday: 07:00 – 17:00<br>Saturday: 08:00 – 14:00 (Roast Lab Only)</p>
+            </div>
+          </div>
+
+          <div class="detail-item">
+            <div class="detail-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <div class="detail-text">
+              <h4>Official Brand Concierge</h4>
+              <p>Support response within 4 hours during roasting operations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stylish Contact Form -->
+      <div class="contact-form-box reveal-up">
+        <form id="contact-form" class="modern-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name <span class="required">*</span></label>
+              <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address <span class="required">*</span></label>
+              <input type="email" id="email" name="email" placeholder="name@example.com" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="roast-type">Interested Roast Type</label>
+              <select id="roast-type" name="roast-type" class="custom-select">
+                <option value="Espresso">Espresso Collection</option>
+                <option value="Filter">Filter Collection</option>
+                <option value="Cold brew">Cold Brew Collection</option>
+                <option value="Single origin">Single Origin Micro-Lots</option>
+                <option value="Signature blends">Signature Blends</option>
+                <option value="Seasonal roast">Seasonal Harvest Roast</option>
+                <option value="General inquiry">General Subscription / Wholesale</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="preferred-date">Preferred Date (For Consultation)</label>
+              <input type="date" id="preferred-date" name="preferred-date">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Message <span class="required">*</span></label>
+            <textarea id="message" name="message" rows="4" placeholder="Share your brewing setup, sensory preferences, or questions..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full btn-submit">
+            <span>Send Message</span>
+            <svg class="btn-arrow" width="18" height="18" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4.16669 10H15.8334M15.8334 10L10 4.16669M15.8334 10L10 15.8334" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="form-feedback" id="form-feedback"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 13. Footer -->
+  <footer class="footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="#" class="brand-logo footer-logo">
+          <span class="logo-icon">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 4C11.58 4 8 7.58 8 12C8 18.5 16 28 16 28C16 28 24 18.5 24 12C24 7.58 20.42 4 16 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M16 16C18.2091 16 20 14.2091 20 12C20 9.79086 18.2091 8 16 8C13.7909 8 12 9.79086 12 12C12 14.2091 13.7909 16 16 16Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="logo-text">Coffee Roastery Brand</span>
+        </a>
+        <p class="footer-tagline">
+          Elevated daily rituals through artisanal small-batch roasting, ethical origin sourcing, and uncompromising sensory precision.
+        </p>
+        <div class="ordering-note">
+          <span>Freshness Guarantee:</span> All coffee orders are roasted fresh daily in small drum batches and dispatched within 24 hours in airtight degassing-valve pouches.
+        </div>
+      </div>
+
+      <div class="footer-nav">
+        <div class="footer-col">
+          <h4>Collections</h4>
+          <ul>
+            <li><a href="#collections">Espresso</a></li>
+            <li><a href="#collections">Filter</a></li>
+            <li><a href="#collections">Cold Brew</a></li>
+            <li><a href="#collections">Single Origin</a></li>
+            <li><a href="#collections">Signature Blends</a></li>
+            <li><a href="#collections">Seasonal Roast</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services & Plans</h4>
+          <ul>
+            <li><a href="#services">Subscriptions</a></li>
+            <li><a href="#services">Wholesale Program</a></li>
+            <li><a href="#services">Tasting Sessions</a></li>
+            <li><a href="#services">Brewing Kits</a></li>
+            <li><a href="#subscriptions">Weekly Box & Bean Club</a></li>
+            <li><a href="#subscriptions">Signature Subscription</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Brand & Journal</h4>
+          <ul>
+            <li><a href="#about">Our Craftsmanship</a></li>
+            <li><a href="#why-choose">Why Choose Us</a></li>
+            <li><a href="#process">How It Works</a></li>
+            <li><a href="#team">Our Roastery Team</a></li>
+            <li><a href="#journal">Brewing Methods</a></li>
+            <li><a href="#contact">Contact & Inquiry</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div class="copyright">
+        &copy; <span id="current-year">2026</span> Coffee Roastery Brand. All rights reserved.
+      </div>
+      <!-- Simple text links only as requested, no real social handles -->
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Shipping & Returns</a>
+        <a href="#">Sensory Guide</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Roast Guide Modal -->
+  <div class="modal-backdrop" id="guide-modal-backdrop">
+    <div class="modal-box" id="guide-modal">
+      <button class="modal-close" id="close-guide-modal" aria-label="Close modal">&times;</button>
+      <div class="modal-header">
+        <span class="section-tag">Sensory Guide</span>
+        <h3>Mastering Your Brew & Grind</h3>
+        <p>Use our reference parameters to achieve optimum extraction across all Coffee Roastery Brand collections.</p>
+      </div>
+      <div class="modal-body">
+        <div class="guide-grid">
+          <div class="guide-card">
+            <h4>Espresso Machine</h4>
+            <p><strong>Grind:</strong> Fine (Table Salt texture)</p>
+            <p><strong>Ratio:</strong> 1:2 (18g dry coffee to 36g espresso output)</p>
+            <p><strong>Water Temp:</strong> 93°C (200°F) • <strong>Time:</strong> 26-30s</p>
+          </div>
+          <div class="guide-card">
+            <h4>Pour-Over / Chemex</h4>
+            <p><strong>Grind:</strong> Medium (Sea Salt texture)</p>
+            <p><strong>Ratio:</strong> 1:16 (20g coffee to 320g water)</p>
+            <p><strong>Water Temp:</strong> 94°C (201°F) • <strong>Time:</strong> 3:15-3:45 min</p>
+          </div>
+          <div class="guide-card">
+            <h4>French Press Immersion</h4>
+            <p><strong>Grind:</strong> Coarse (Coarse Sand texture)</p>
+            <p><strong>Ratio:</strong> 1:15 (30g coffee to 450g water)</p>
+            <p><strong>Water Temp:</strong> 95°C (203°F) • <strong>Time:</strong> 4:00 min steep</p>
+          </div>
+          <div class="guide-card">
+            <h4>Cold Brew Steep</h4>
+            <p><strong>Grind:</strong> Extra Coarse (Raw Sugar texture)</p>
+            <p><strong>Ratio:</strong> 1:8 concentrate (100g coffee to 800g cold water)</p>
+            <p><strong>Time:</strong> 14-16 hours ambient or refrigerated steep</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Shopping Bag / Toast Drawer Notification -->
+  <div class="cart-toast" id="cart-toast">
+    <div class="toast-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <path d="M16 10a4 4 0 0 1-8 0"></path>
+      </svg>
+    </div>
+    <div class="toast-content">
+      <h5 id="toast-title">Added to Bag</h5>
+      <p id="toast-message">Espresso Collection ($18.00) has been added to your selection.</p>
+    </div>
+    <button class="toast-close" id="close-toast">&times;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
